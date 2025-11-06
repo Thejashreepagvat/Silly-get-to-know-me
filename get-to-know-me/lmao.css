@@ -1,0 +1,17 @@
+body{
+  background-color: rgb(255, 231, 235);
+}
+
+.thejashree{
+  width:500px;
+  height:400px;
+  margin-left: 500px;
+  border-radius: 100px;
+}
+
+a{
+  color:rgb(251, 103, 128);
+  font-size: 30px;
+  margin-left: 600px;
+  font-weight: bolder;
+}
